@@ -48,7 +48,7 @@ Zhihuang Liu is an Assistant Professor at the School of Informatics, Xiamen Univ
 - 2025.12: Received appreciation for reviewing service and awarded **ACM Professional Membership**.
 - 2025.11: An effort on *Security Vulnerabilities in Self-Hosted LLM Services* has now gained <span style="color:#dd0000">7</span> CVE IDs after months of waiting. Wish us luck!
 - 2025.11: Nominated and elected to the *WWW2026 Program Committee*.
-- 2025.08: One paper has been accepted by IEEE Transactions on Circuits and Systems for Video Technology (CCF B, JCR Q1, <span style="color:#dd0000">IF:11.1</span>, 中科院<span style="color:#dd0000">一区TOP</span>).
+- 2025.08: One paper has been accepted by IEEE Transactions on Circuits and Systems for Video Technology (CCF B, JCR Q1, <span style="color:#dd0000">IF:11.1</span>, 中科院<span style="color:#dd0000">一区TOP</span>).lzhliu@nudt.edu.cn
 - 2025.05: A paper titled **Risk-Aware Privacy Preservation for LLM Inference** has been submitted to TIFS (CCF <span style="color:#dd0000">A</span>, JCR Q1, IF: 8.0, 中科院<span style="color:#dd0000">一区TOP</span>) for consideration. Wish us luck!
 - 2025.03: One paper has been accepted by IEEE Transactions on Circuits and Systems for Video Technology (CCF B, JCR Q1, <span style="color:#dd0000">IF:11.1</span>, 中科院<span style="color:#dd0000">一区TOP</span>).
 - 2025.03: One paper has been accepted by IEEE Transactions on Big Data (CCF C, JCR Q1, IF:5.7, 中科院二区).
@@ -278,4 +278,4 @@ IEEE Transactions on Emerging Topics in Computing
 
 # 📬 Contact
 
-**Email:** herecristliu@gmail.com, lzhliu@nudt.edu.cn
+**Email:** lzhliu@xmu.edu.cn, herecristliu@gmail.com
