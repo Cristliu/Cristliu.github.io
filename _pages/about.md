@@ -69,7 +69,7 @@ Zhihuang Liu is an Assistant Professor at the School of Informatics, Xiamen Univ
 **What Users Ask, Policies Miss: Unveiling the Gap Between Community-Expressed Privacy Concerns and LLM Provider Policies**
 <p style="color:#006600"><span style="font-weight:bold">Zhihuang Liu</span>, Zhen Huang, Ling Hu, Yifan Yang, Zhiping Cai*</p>
 The 35th USENIX Security Symposium
-[[Paper]](https://www.researchgate.net/publication/406494902) [[PDF]](pdfs/Security26_LLMPrivacyGap.pdf) [[Project]](https://github.com/TheFatInsect/LLM-Privacy-Gap) [[Code]](https://github.com/TheFatInsect/LLM-Privacy-Gap)
+[[Paper]](https://www.usenix.org/conference/usenixsecurity26/presentation/liu-zhihuang) [[PDF]](pdfs/Security26_LLMPrivacyGap.pdf) [[Project]](https://github.com/TheFatInsect/LLM-Privacy-Gap) [[Code]](https://github.com/TheFatInsect/LLM-Privacy-Gap)
 
 - This paper conducts the first large-scale, community-driven audit that links user-expressed LLM privacy concerns to provider-specific policy evidence. This work develops pioneering taxonomies of privacy concerns and privacy policy gaps, providing systematic evidence for understanding policy disclosure deficiencies and user perception barriers in current LLM privacy governance. It further proposes solutions to advance privacy governance and privacy-preserving technologies, laying an empirical foundation for subsequent privacy research and security regulation by relevant stakeholders.
 
