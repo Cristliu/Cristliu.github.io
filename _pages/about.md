@@ -37,6 +37,10 @@ Zhihuang Liu is an Assistant Professor at the School of Informatics, Xiamen Univ
 <span class='anchor' id='news'></span>
 
 # 🎉 News
+- 2026.12: Our paper **A Privacy Visualization System for the Bound-Aware Sharing of Tabular Medical Data** was accepted by **Big Data Mining and Analytics** (CCF-T1, 中科院一区 TOP, IF 6.1).
+- 2026.12: Our paper **Hold or Fold: Capability-Aware Efficient Collaborative Inference between Small and Large Language Models** was accepted at the **41st AAAI Conference on Artificial Intelligence (AAAI-27)** (CCF <span style="color:#dd0000">A</span>).
+- 2026.12: Our paper **Coin: Cost-Optimized Hybrid Inference for Internet Device Identification** was accepted at the **41st AAAI Conference on Artificial Intelligence (AAAI-27)** (CCF <span style="color:#dd0000">A</span>).
+- 2026.09: I received the **ACM SIGCSE China Outstanding Doctoral Dissertation Award** as one of two recipients nationwide.
 - 2026.07: One paper titled **Comprehensive Measurement of IPv6 Inbound Source Address Validation Deployment via Global Counter Side-Channel** has been accepted by **IEEE Transactions on Networking (CCF <span style="color:#dd0000">A</span>, JCR Q1, IF: 5.3)**.
 - 2026.06: Happy to announce that our paper titled **What Users Ask, Policies Miss: Unveiling the Gap Between Community-Expressed Privacy Concerns and LLM Provider Policies** has been accepted by **The 35th USENIX Security Symposium (USENIX Security'26) (<span style="color:#dd0000">Top-tier</span> security conference, Core <span style="color:#dd0000">A*</span>, CCF <span style="color:#dd0000">A</span>, AR: approx. <span style="color:#dd0000">13%</span>)**. Delighted to receive my second paper in the Big Four before Ph.D. graduation.
 - 2026.05: One paper titled **Propagating Unsafe Actions in LLM Controlled Multi-Robot Collaboration via Single Robot Compromise** has been accepted by **International Joint Conference on Artificial Intelligence (IJCAI'26) (Core <span style="color:#dd0000">A*</span>, CCF <span style="color:#dd0000">B</span>)**. Congratulations to **Zhen Huang**, even though IJCAI was reclassified from CCF <span style="color:#dd0000">A</span> to CCF <span style="color:#dd0000">B</span> after our submission.
@@ -207,6 +211,7 @@ IEEE Transactions on Emerging Topics in Computing
 
 # 🗂️ Selected Projects
 
+- **Research and Validation of Key Technologies for Intelligent Management of 6G Radio Access Networks through Multi-Agent Collaboration** (基于多智能体协同的6G接入网智能管理关键技术研究与验证). I lead this subproject under the National Science and Technology Major Project of China. Its budget is **RMB 1,192,800**.
 - [2023.09-2025.10] National Key Research and Development Program of China: Research on Feature Extraction and Secure Computing Framework of Clinical Big Data for Drug R&D.
 - [2022-2023] Fujian FuHaiChuang Petrochemical: Research and Development of Cyberspace Security Science and Technology.
 - [2021-2022] State Grid Corporation of China: Research and Development of Survivability Analysis Technology for Data Network Systems.
@@ -230,6 +235,7 @@ IEEE Transactions on Emerging Topics in Computing
 
 # 🎖️ Selected Awards
 
+- [2026.09] Outstanding Doctoral Dissertation Award, ACM SIGCSE China Chapter. (ACM SIGCSE 中国分会优秀博士论文奖)
 - [2024.12] Outstanding Student, National University of Defense Technology. (优秀学员)
 - [2024.12] National Scholarship, Ministry of Education, China. (博士研究生国家奖学金)
 - [2024.08] Excellent Master Thesis, Fuzhou University. (优秀硕士论文)
