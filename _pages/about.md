@@ -212,10 +212,7 @@ IEEE Transactions on Emerging Topics in Computing
 
 # 🗂️ Selected Projects
 
-- [2026.12] **Research and Validation of Key Technologies for Intelligent Management of 6G Radio Access Networks through Multi-Agent Collaboration**
-  - National Science and Technology Major Project of China
-  - Subproject lead
-  - Subproject budget of **RMB 1,192,800**
+- [2026.12-2029.12] National Science and Technology Major Project of China: Research and Validation of Key Technologies for Intelligent Management of 6G Radio Access Networks through Multi-Agent Collaboration (Subproject lead, RMB120W).
 - [2023.09-2025.10] National Key Research and Development Program of China: Research on Feature Extraction and Secure Computing Framework of Clinical Big Data for Drug R&D.
 - [2022-2023] Fujian FuHaiChuang Petrochemical: Research and Development of Cyberspace Security Science and Technology.
 - [2021-2022] State Grid Corporation of China: Research and Development of Survivability Analysis Technology for Data Network Systems.
@@ -261,29 +258,36 @@ IEEE Transactions on Emerging Topics in Computing
 
 # 👐🏼 Selected Services
 
-## Journal Reviewer
+## Peer Review
+
+**Journal Reviewer**
 
 - IEEE Transactions on Dependable and Secure Computing (**TDSC**), IEEE Transactions on Image Processing (**TIP**), IEEE Transactions on Wireless Communications (**TWC**), IEEE Transactions on Systems, Man, and Cybernetics: Systems (**TSMC**)
-- IEEE Internet of Things Journal (**IOTJ**), SCIENCE CHINA Information Sciences (*Chinese*), Journal of Parallel and Distributed Computing (JPDC)
+- IEEE Internet of Things Journal (**IoTJ**), SCIENCE CHINA Information Sciences (Chinese edition), Journal of Parallel and Distributed Computing (**JPDC**)
 - The Journal of Supercomputing, Software Quality Journal, Scientific Reports, International Journal of Machine Learning and Cybernetics
 
-## Conference Reviewer (Program Committee)
+**Conference Reviewer / Program Committee Member**
 
-- The Annual Conference on Neural Information Processing Systems (**NeurIPS**), The IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**), The Web Conference (**WWW**), The Association for the Advancement of Artificial Intelligence (**AAAI**)
-- The International Joint Conference on Artificial Intelligence (**IJCAI**), ACM International Conference on Multimedia (**MM**)
+- Conference on Neural Information Processing Systems (**NeurIPS**), IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**), The Web Conference (**WWW**)
+- AAAI Conference on Artificial Intelligence (**AAAI**), International Joint Conference on Artificial Intelligence (**IJCAI**), ACM International Conference on Multimedia (**ACM MM**)
 
-## Invited Talks
-- *2024.09*, Excellent Doctoral Student Forum, Xiamen, Organized by Xiamen University.
+## Conference Organization & Invited Talks
 
-## Teaching Assistant
-- Undergraduate thesis supervision
-- Course: Network Management
+- [2026.11] **Local Organizing Committee Chair**, 4th China Conference on Networking (**CCF ChinaNet 2026**), Xiamen.
+- [2026.11] **Technical Forum Moderator**, 2026 Conference on Intelligent Information Security and Annual Meeting of the CCF Technical Committee on Information Security, Xiamen.
+- [2024.09] **Invited Speaker**, Excellent Doctoral Student Forum, Xiamen University, Xiamen.
 
-## Policy Report
-- Conducted comprehensive analysis on the deployment risks associated with localizing large language models. Authored a policy brief on Analysis and Countermeasures for xxxx Open‑Source Large AI Models. The resulting report was submitted to a xxxx, informing high‑level decision‑making.
+## Teaching
 
-## Cyber Security Audit & Report
-- Identified critical Jailbreak Vulnerabilities in a LLM‑based Intelligent Assistant integrated within a xxxx. Conducted scanning on the website, revealing multiple high‑risk, web‑related vulnerabilities. Promptly reported findings to the center’s authority for immediate mitigation.
+- Computer Networks and Communications（计算机网络与通信）
+- Introduction to Computational Thinking（计算思维导论）
+- Discrete Mathematics（离散数学）
+- Introduction to Cyberspace Security（网络空间安全导论）
+
+## Policy Reports & Cybersecurity Audits
+
+- **Policy brief.** Conducted comprehensive analysis on the deployment risks associated with localizing large language models. Authored a policy brief on Analysis and Countermeasures for xxxx Open‑Source Large AI Models. The resulting report was submitted to a xxxx, informing high‑level decision‑making.
+- **Cybersecurity audit.** Identified critical Jailbreak Vulnerabilities in a LLM‑based Intelligent Assistant integrated within a xxxx. Conducted scanning on the website, revealing multiple high‑risk, web‑related vulnerabilities. Promptly reported findings to the center’s authority for immediate mitigation.
 
 <span class='anchor' id='contact'></span>
 
