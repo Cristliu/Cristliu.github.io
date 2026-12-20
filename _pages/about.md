@@ -37,6 +37,7 @@ Zhihuang Liu is an Assistant Professor at the School of Informatics, Xiamen Univ
 <span class='anchor' id='news'></span>
 
 # 🎉 News
+- 2026.12: Our paper **RoboTopo: Inferring Hidden Communication Topology in LLM-Controlled Multi-Robot Systems** was accepted at the **International Conference on Learning Representations (ICLR 2027)**. Congratulations to **Zhen Huang**!
 - 2026.12: Our paper **A Privacy Visualization System for the Bound-Aware Sharing of Tabular Medical Data** was accepted by **Big Data Mining and Analytics (CCF-T1, IF: 6.1, 中科院<span style="color:#dd0000">一区TOP</span>)**.
 - 2026.12: Our paper **Hold or Fold: Capability-Aware Efficient Collaborative Inference between Small and Large Language Models** was accepted at the **41st AAAI Conference on Artificial Intelligence (AAAI-27) (CCF <span style="color:#dd0000">A</span>)**.
 - 2026.12: Our paper **Coin: Cost-Optimized Hybrid Inference for Internet Device Identification** was accepted at the **41st AAAI Conference on Artificial Intelligence (AAAI-27) (CCF <span style="color:#dd0000">A</span>)**.
